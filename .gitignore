@@ -1,0 +1,20 @@
+# secrets
+.env
+.env.local
+rag/.env
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# data (keep folder skeleton only)
+rag/data/**
+!rag/data/**/
+!rag/data/**/.gitkeep
+# node
+web/node_modules/
+web/.next/
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/

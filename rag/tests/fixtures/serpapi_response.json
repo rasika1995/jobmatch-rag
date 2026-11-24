@@ -1,0 +1,27 @@
+{
+ "jobs_results": [
+  {
+   "job_id": "sa-1",
+   "title": "Frontend Engineer",
+   "company_name": "Delta Apps",
+   "location": "Anywhere",
+   "via": "LinkedIn",
+   "description": "Frontend Engineer building React and TypeScript apps with Next.js. Remote position across the US.",
+   "detected_extensions": {
+    "posted_at": "3 days ago",
+    "work_from_home": true,
+    "schedule_type": "Full-time"
+   },
+   "apply_options": [
+    {
+     "title": "LinkedIn",
+     "link": "https://www.linkedin.com/jobs/view/1000000005/"
+    },
+    {
+     "title": "Company site",
+     "link": "https://delta.example/jobs/5"
+    }
+   ]
+  }
+ ]
+}

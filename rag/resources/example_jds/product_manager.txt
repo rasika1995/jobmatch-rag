@@ -1,0 +1,16 @@
+Product Manager - New York, NY (On-site)
+
+We are hiring a Product Manager to own the roadmap for our B2B analytics product.
+
+Responsibilities
+- Define product strategy and roadmap with stakeholders
+- Run user research and A/B testing to validate ideas
+- Write clear requirements and work with engineering in an Agile/Scrum team using Jira
+- Track OKRs and product metrics in Looker or Tableau
+
+Requirements
+- 4+ years of product management experience, ideally B2B SaaS
+- Strong data analysis skills including SQL
+- Excellent stakeholder management
+
+Nice to have: experience with Salesforce integrations. On-site in New York, full-time.

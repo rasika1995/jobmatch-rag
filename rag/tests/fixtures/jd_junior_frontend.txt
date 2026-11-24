@@ -1,0 +1,17 @@
+Junior Frontend Developer - Remote
+
+Join our product team to build fast, accessible web applications used by thousands of customers.
+
+What you will do
+- Build user interfaces with React and TypeScript
+- Work with designers in Figma to implement our design system
+- Write unit tests with Jest and end-to-end tests with Cypress
+- Consume REST APIs and GraphQL endpoints
+
+What we are looking for
+- 1+ years building production web apps
+- Strong JavaScript, TypeScript, HTML and CSS
+- Experience with React and Next.js
+- Understanding of accessibility (WCAG)
+
+Nice to have: Tailwind CSS, Storybook, Node.js. Fully remote, full-time.

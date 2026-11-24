@@ -1,0 +1,21 @@
+Senior Data Engineer - London (Hybrid)
+
+We are looking for a Senior Data Engineer to design and build scalable data pipelines that power analytics and machine learning across the business.
+
+Responsibilities
+- Build and maintain batch and streaming pipelines using Apache Spark and Kafka
+- Orchestrate workflows with Airflow and model data with dbt
+- Own our AWS data platform (S3, Redshift, Lambda) and infrastructure as code with Terraform
+- Partner with data scientists to productionise ML features
+
+Requirements
+- 5+ years of experience in data engineering
+- Strong Python and SQL
+- Hands-on experience with Spark, Airflow and AWS
+- Experience with data modeling and data warehousing
+
+Nice to have
+- Databricks or Snowflake
+- Kubernetes and Docker
+
+Hybrid: 2 days a week in our London office. Full-time, permanent.

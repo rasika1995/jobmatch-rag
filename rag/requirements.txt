@@ -1,0 +1,23 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic>=2
+pydantic-settings
+python-dotenv
+openai
+httpx
+tenacity
+qdrant-client
+rank-bm25
+rapidfuzz
+pymupdf
+python-docx
+pillow
+pycountry
+geonamescache
+pyyaml
+pandas
+apscheduler
+kaggle
+six              # kaggle 2.x imports it without declaring it as a dependency
+pytest

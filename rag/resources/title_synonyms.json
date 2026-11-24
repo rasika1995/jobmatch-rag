@@ -1,0 +1,85 @@
+{
+ "software engineer": [
+  "software developer",
+  "developer",
+  "programmer",
+  "swe",
+  "software development engineer"
+ ],
+ "data engineer": [
+  "big data engineer",
+  "etl developer",
+  "data platform engineer"
+ ],
+ "data scientist": [
+  "ml scientist",
+  "applied scientist"
+ ],
+ "machine learning engineer": [
+  "ml engineer",
+  "ai engineer",
+  "mle"
+ ],
+ "data analyst": [
+  "business intelligence analyst",
+  "bi analyst",
+  "analytics analyst"
+ ],
+ "product manager": [
+  "pm",
+  "product owner",
+  "po"
+ ],
+ "frontend engineer": [
+  "frontend developer",
+  "front-end developer",
+  "front end developer",
+  "ui developer",
+  "front-end engineer"
+ ],
+ "backend engineer": [
+  "backend developer",
+  "back-end developer",
+  "back end developer",
+  "back-end engineer"
+ ],
+ "full stack engineer": [
+  "full stack developer",
+  "fullstack developer",
+  "full-stack developer",
+  "full-stack engineer"
+ ],
+ "devops engineer": [
+  "site reliability engineer",
+  "sre",
+  "platform engineer",
+  "cloud engineer"
+ ],
+ "ux designer": [
+  "ui/ux designer",
+  "product designer",
+  "ux/ui designer",
+  "ui designer"
+ ],
+ "qa engineer": [
+  "test engineer",
+  "sdet",
+  "quality assurance engineer",
+  "qa analyst"
+ ],
+ "account executive": [
+  "sales executive",
+  "ae"
+ ],
+ "marketing manager": [
+  "digital marketing manager",
+  "growth marketing manager"
+ ],
+ "accountant": [
+  "staff accountant"
+ ],
+ "project manager": [
+  "program manager",
+  "delivery manager"
+ ]
+}

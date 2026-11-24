@@ -1,0 +1,12 @@
+# Seed searches for live ingestion (JSearch / SerpApi). Each query costs `pages` API calls.
+pages: 1
+date_posted: week
+queries:
+  - {family: software, query: "software engineer", location: "London, UK"}
+  - {family: software, query: "backend engineer", location: "Remote"}
+  - {family: data, query: "data engineer", location: "London, UK"}
+  - {family: data, query: "data scientist", location: "Remote"}
+  - {family: product, query: "product manager", location: "London, UK"}
+  - {family: design, query: "ux designer", location: "Remote"}
+  - {family: marketing, query: "digital marketing manager", location: "New York, NY"}
+  - {family: sales, query: "account executive", location: "New York, NY"}

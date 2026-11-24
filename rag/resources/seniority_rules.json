@@ -1,0 +1,58 @@
+{
+ "intern": [
+  "intern",
+  "internship",
+  "trainee",
+  "apprentice"
+ ],
+ "junior": [
+  "junior",
+  "jr",
+  "entry level",
+  "entry-level",
+  "graduate"
+ ],
+ "mid": [
+  "mid",
+  "mid-level",
+  "intermediate"
+ ],
+ "senior": [
+  "senior",
+  "sr",
+  "experienced"
+ ],
+ "lead": [
+  "lead",
+  "staff",
+  "tech lead",
+  "team lead"
+ ],
+ "principal": [
+  "principal",
+  "distinguished",
+  "architect"
+ ],
+ "manager": [
+  "manager",
+  "head of"
+ ],
+ "director": [
+  "director",
+  "vp",
+  "vice president",
+  "chief",
+  "cto",
+  "cio",
+  "cfo",
+  "ceo"
+ ],
+ "dataset_levels": {
+  "Internship": "intern",
+  "Entry level": "junior",
+  "Associate": "junior",
+  "Mid-Senior level": "senior",
+  "Director": "director",
+  "Executive": "director"
+ }
+}

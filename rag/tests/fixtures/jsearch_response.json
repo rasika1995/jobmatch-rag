@@ -1,0 +1,49 @@
+{
+ "status": "OK",
+ "data": [
+  {
+   "job_id": "js-1",
+   "job_title": "Senior Data Engineer",
+   "employer_name": "Acme Analytics",
+   "job_publisher": "LinkedIn",
+   "job_apply_link": "https://www.linkedin.com/jobs/view/1000000001/",
+   "apply_options": [
+    {
+     "publisher": "LinkedIn",
+     "apply_link": "https://www.linkedin.com/jobs/view/1000000001/"
+    }
+   ],
+   "job_description": "We are hiring a Senior Data Engineer to build scalable data pipelines.\nResponsibilities\n- Build batch and streaming pipelines with Apache Spark and Kafka\n- Orchestrate workflows with Airflow and model data with dbt\n- Run our AWS data platform (S3, Redshift)\nRequirements\n- 5+ years of data engineering experience\n- Strong Python and SQL\nNice to have\n- Databricks\nThis is a hybrid role, 2 days a week in our London office.",
+   "job_city": "London",
+   "job_state": "England",
+   "job_country": "GB",
+   "job_is_remote": false,
+   "job_posted_at_datetime_utc": "2026-11-18T09:00:00.000Z",
+   "job_offer_expiration_datetime_utc": null,
+   "job_employment_type": "FULLTIME",
+   "job_min_salary": 80000,
+   "job_max_salary": 100000,
+   "job_salary_currency": "GBP",
+   "job_salary_period": "YEAR",
+   "job_required_skills": [
+    "Python",
+    "Spark"
+   ]
+  },
+  {
+   "job_id": "js-2",
+   "job_title": "Data Analyst",
+   "employer_name": "Mu Retail",
+   "job_publisher": "Indeed",
+   "job_apply_link": "https://www.indeed.example/viewjob?jk=2",
+   "apply_options": [],
+   "job_description": "Data Analyst using SQL, Tableau and Excel to build dashboards for retail operations teams.",
+   "job_city": "Leeds",
+   "job_state": null,
+   "job_country": "GB",
+   "job_is_remote": false,
+   "job_posted_at_datetime_utc": "2026-11-19T09:00:00.000Z",
+   "job_employment_type": "FULLTIME"
+  }
+ ]
+}

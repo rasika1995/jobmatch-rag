@@ -1,0 +1,494 @@
+{
+ "Python": [
+  "python3"
+ ],
+ "Java": [],
+ "JavaScript": [
+  "js",
+  "ecmascript"
+ ],
+ "TypeScript": [
+  "ts"
+ ],
+ "Go": [
+  "golang"
+ ],
+ "Rust": [],
+ "C++": [
+  "cpp"
+ ],
+ "C#": [
+  "csharp",
+  "c sharp"
+ ],
+ "Ruby": [],
+ "PHP": [],
+ "Kotlin": [],
+ "Swift": [],
+ "Scala": [],
+ "R": [],
+ "MATLAB": [],
+ "Perl": [],
+ "Bash": [
+  "shell scripting",
+  "shell script"
+ ],
+ "PowerShell": [],
+ "Dart": [],
+ "Objective-C": [],
+ "Elixir": [],
+ "Haskell": [],
+ "Julia": [],
+ "SQL": [
+  "structured query language"
+ ],
+ "T-SQL": [
+  "tsql"
+ ],
+ "PL/SQL": [
+  "plsql"
+ ],
+ "HTML": [
+  "html5"
+ ],
+ "CSS": [
+  "css3"
+ ],
+ "Sass": [
+  "scss"
+ ],
+ "GraphQL": [],
+ "VBA": [],
+ "COBOL": [],
+ "Solidity": [],
+ "React": [
+  "react.js",
+  "reactjs"
+ ],
+ "Next.js": [
+  "nextjs"
+ ],
+ "Angular": [
+  "angularjs",
+  "angular.js"
+ ],
+ "Vue.js": [
+  "vue",
+  "vuejs"
+ ],
+ "Svelte": [],
+ "Redux": [],
+ "Tailwind CSS": [
+  "tailwind",
+  "tailwindcss"
+ ],
+ "Bootstrap": [],
+ "jQuery": [],
+ "Webpack": [],
+ "Vite": [],
+ "React Native": [],
+ "Flutter": [],
+ "Storybook": [],
+ "Jest": [],
+ "Cypress": [],
+ "Playwright": [],
+ "Selenium": [],
+ "Node.js": [
+  "node",
+  "nodejs"
+ ],
+ "Express.js": [
+  "expressjs"
+ ],
+ "NestJS": [],
+ "Django": [],
+ "Flask": [],
+ "FastAPI": [],
+ "Spring Boot": [
+  "springboot",
+  "spring framework"
+ ],
+ "Hibernate": [],
+ ".NET": [
+  "dotnet",
+  ".net core",
+  "asp.net",
+  "asp.net core"
+ ],
+ "Ruby on Rails": [
+  "rails"
+ ],
+ "Laravel": [],
+ "REST APIs": [
+  "restful",
+  "rest api",
+  "restful apis",
+  "restful api",
+  "rest apis"
+ ],
+ "gRPC": [],
+ "Microservices": [
+  "microservice",
+  "micro-services"
+ ],
+ "Kafka": [
+  "apache kafka"
+ ],
+ "RabbitMQ": [],
+ "Redis": [],
+ "Celery": [],
+ "WebSockets": [
+  "websocket"
+ ],
+ "OAuth": [
+  "oauth2",
+  "oauth 2.0"
+ ],
+ "PostgreSQL": [
+  "postgres",
+  "psql"
+ ],
+ "MySQL": [],
+ "SQL Server": [
+  "mssql",
+  "microsoft sql server"
+ ],
+ "Oracle Database": [
+  "oracle db"
+ ],
+ "MongoDB": [
+  "mongo"
+ ],
+ "Cassandra": [
+  "apache cassandra"
+ ],
+ "DynamoDB": [
+  "amazon dynamodb"
+ ],
+ "Elasticsearch": [
+  "elastic search"
+ ],
+ "SQLite": [],
+ "Neo4j": [],
+ "Snowflake": [],
+ "BigQuery": [
+  "google bigquery"
+ ],
+ "Redshift": [
+  "amazon redshift"
+ ],
+ "Databricks": [],
+ "Delta Lake": [],
+ "ClickHouse": [],
+ "Teradata": [],
+ "Firebase": [],
+ "Supabase": [],
+ "Apache Spark": [
+  "spark",
+  "pyspark"
+ ],
+ "Hadoop": [
+  "apache hadoop",
+  "hdfs"
+ ],
+ "Hive": [
+  "apache hive"
+ ],
+ "Airflow": [
+  "apache airflow"
+ ],
+ "dbt": [
+  "data build tool"
+ ],
+ "Flink": [
+  "apache flink"
+ ],
+ "Apache Beam": [],
+ "ETL": [
+  "elt",
+  "etl pipelines"
+ ],
+ "Data Warehousing": [
+  "data warehouse",
+  "data warehouses"
+ ],
+ "Data Modeling": [
+  "data modelling",
+  "dimensional modeling"
+ ],
+ "Pandas": [],
+ "NumPy": [],
+ "scikit-learn": [
+  "sklearn",
+  "scikit learn"
+ ],
+ "TensorFlow": [],
+ "PyTorch": [],
+ "Keras": [],
+ "XGBoost": [],
+ "LightGBM": [],
+ "Machine Learning": [],
+ "Deep Learning": [],
+ "NLP": [
+  "natural language processing"
+ ],
+ "Computer Vision": [],
+ "LLMs": [
+  "large language models",
+  "llm",
+  "generative ai",
+  "genai"
+ ],
+ "RAG": [
+  "retrieval augmented generation",
+  "retrieval-augmented generation"
+ ],
+ "MLOps": [],
+ "MLflow": [],
+ "Kubeflow": [],
+ "Hugging Face": [
+  "huggingface"
+ ],
+ "LangChain": [],
+ "Vector Databases": [
+  "vector database"
+ ],
+ "Statistics": [
+  "statistical analysis",
+  "statistical modeling"
+ ],
+ "A/B Testing": [
+  "ab testing",
+  "a/b tests",
+  "experimentation"
+ ],
+ "Data Analysis": [
+  "data analytics"
+ ],
+ "Data Visualization": [
+  "data visualisation"
+ ],
+ "Tableau": [],
+ "Power BI": [
+  "powerbi"
+ ],
+ "Looker": [],
+ "Excel": [
+  "microsoft excel",
+  "ms excel"
+ ],
+ "Google Analytics": [],
+ "Jupyter": [
+  "jupyter notebook"
+ ],
+ "AWS": [
+  "amazon web services"
+ ],
+ "Azure": [
+  "microsoft azure"
+ ],
+ "GCP": [
+  "google cloud",
+  "google cloud platform"
+ ],
+ "Docker": [
+  "containerization"
+ ],
+ "Kubernetes": [
+  "k8s"
+ ],
+ "Terraform": [],
+ "Ansible": [],
+ "Helm": [],
+ "Jenkins": [],
+ "GitHub Actions": [],
+ "GitLab CI": [
+  "gitlab ci/cd"
+ ],
+ "CI/CD": [
+  "continuous integration",
+  "continuous delivery",
+  "continuous deployment"
+ ],
+ "Linux": [
+  "unix"
+ ],
+ "Git": [
+  "version control"
+ ],
+ "Prometheus": [],
+ "Grafana": [],
+ "Datadog": [],
+ "Splunk": [],
+ "AWS Lambda": [
+  "lambda"
+ ],
+ "Amazon S3": [
+  "s3"
+ ],
+ "EC2": [
+  "amazon ec2"
+ ],
+ "Serverless": [],
+ "CloudFormation": [],
+ "Nginx": [],
+ "Site Reliability Engineering": [
+  "sre"
+ ],
+ "Observability": [],
+ "Networking": [
+  "tcp/ip"
+ ],
+ "Cybersecurity": [
+  "cyber security",
+  "information security",
+  "infosec"
+ ],
+ "Penetration Testing": [
+  "pen testing",
+  "pentesting"
+ ],
+ "SIEM": [],
+ "IAM": [
+  "identity and access management"
+ ],
+ "Zero Trust": [],
+ "SOC 2": [
+  "soc2"
+ ],
+ "ISO 27001": [],
+ "Vulnerability Management": [],
+ "Agile": [
+  "agile methodologies"
+ ],
+ "Scrum": [],
+ "Kanban": [],
+ "Jira": [],
+ "Confluence": [],
+ "Product Management": [
+  "product strategy"
+ ],
+ "Roadmapping": [
+  "product roadmap",
+  "roadmaps",
+  "roadmap"
+ ],
+ "User Research": [
+  "ux research"
+ ],
+ "Figma": [],
+ "Sketch": [],
+ "Adobe XD": [],
+ "UX Design": [
+  "user experience"
+ ],
+ "UI Design": [
+  "user interface design"
+ ],
+ "Wireframing": [
+  "wireframes"
+ ],
+ "Prototyping": [],
+ "Design Systems": [
+  "design system"
+ ],
+ "Accessibility": [
+  "wcag",
+  "a11y"
+ ],
+ "Stakeholder Management": [],
+ "OKRs": [],
+ "System Design": [
+  "distributed systems",
+  "system architecture"
+ ],
+ "Software Architecture": [],
+ "TDD": [
+  "test driven development",
+  "test-driven development"
+ ],
+ "Unit Testing": [
+  "unit tests"
+ ],
+ "QA": [
+  "quality assurance"
+ ],
+ "Test Automation": [
+  "automated testing"
+ ],
+ "SEO": [
+  "search engine optimization"
+ ],
+ "SEM": [
+  "search engine marketing",
+  "ppc",
+  "google ads"
+ ],
+ "Content Marketing": [],
+ "Social Media Marketing": [],
+ "Email Marketing": [],
+ "Marketing Automation": [
+  "hubspot",
+  "marketo"
+ ],
+ "Salesforce": [
+  "sfdc"
+ ],
+ "CRM": [
+  "customer relationship management"
+ ],
+ "B2B Sales": [],
+ "Lead Generation": [],
+ "Account Management": [],
+ "Negotiation": [],
+ "Business Development": [],
+ "Customer Success": [],
+ "Financial Modeling": [
+  "financial modelling"
+ ],
+ "Accounting": [],
+ "GAAP": [],
+ "IFRS": [],
+ "Budgeting": [
+  "forecasting"
+ ],
+ "SAP": [],
+ "QuickBooks": [],
+ "Financial Analysis": [],
+ "Auditing": [],
+ "Tax": [
+  "taxation"
+ ],
+ "Payroll": [],
+ "Project Management": [
+  "pmp"
+ ],
+ "Supply Chain": [
+  "supply chain management"
+ ],
+ "Logistics": [],
+ "Procurement": [],
+ "Recruiting": [
+  "recruitment",
+  "talent acquisition"
+ ],
+ "HRIS": [],
+ "Six Sigma": [
+  "lean six sigma"
+ ],
+ "Operations Management": [],
+ "Copywriting": [],
+ "Technical Writing": [],
+ "Customer Service": [
+  "customer support"
+ ],
+ "Data Entry": [],
+ "Nursing": [
+  "registered nurse"
+ ],
+ "Patient Care": [],
+ "Electronic Health Records": [
+  "ehr",
+  "emr"
+ ]
+}
